@@ -1,7 +1,14 @@
+
+from flask import Flask
+
+app = Flask(__name__)
+
+@app.route('/')
 def home():
-  return """
-  <html>
-  <body>
-  <p>hello</p>
-  </body>
-  </html>"""
+    return """
+    <html>
+    <body>
+        <p>hello</p>
+    </body>
+    </html>
+    """
